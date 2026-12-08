@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Shop - E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mini Shop</h1>
+        <p>Find your favourite products</p>
+    </header>
+
+    <main class="container">
+
+        <section class="products-section">
+            <h2>Our Products</h2>
+            <div id="productContainer" class="product-container"></div>
+        </section>
+
+        <section class="cart-section">
+            <h2>Shopping Cart (<span id="cartCount">0</span>)</h2>
+
+            <div id="cartContainer"></div>
+
+            <div class="cart-summary">
+                <p>Subtotal: <span id="subtotal">₹0</span></p>
+                <p>Delivery: <span id="delivery">₹0</span></p>
+                <h3>Total: <span id="total">₹0</span></h3>
+
+                <button id="checkoutBtn" class="checkout-btn">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <dialog id="checkoutDialog">
+        <h2>Order Summary</h2>
+        <div id="orderSummary"></div>
+        <h3 id="finalTotal"></h3>
+        <p class="demo-note">Demo checkout only. No payment will be taken.</p>
+        <button id="closeDialog">Close</button>
+    </dialog>
+
+    <footer>
+        <p>© 2026 Mini Shop | Demo E-Commerce Website</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
